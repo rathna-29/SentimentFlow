@@ -1,5 +1,7 @@
 SentimentFlow – Multi-Container Real-Time Sentiment Dashboard
+
 Project Overview
+
 SentimentFlow is an AI-powered sentiment analysis application that analyses customer reviews and classifies them into three sentiment categories: Positive, Neutral, and Negative.
 
 It uses a pretrained Hugging Face Transformer model to perform sentiment prediction, FastAPI to provide backend services, Streamlit to deliver an interactive dashboard, and Redis to store review history.
